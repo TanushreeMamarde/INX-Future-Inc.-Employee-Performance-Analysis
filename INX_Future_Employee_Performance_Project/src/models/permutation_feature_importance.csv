@@ -1,0 +1,27 @@
+Feature,Importance Mean,Importance Std
+EmpEnvironmentSatisfaction,0.2914837666469304,0.043284997756310305
+EmpLastSalaryHikePercent,0.259297790277999,0.01887192114795335
+YearsSinceLastPromotion,0.09243602481854254,0.028493449575324823
+EmpDepartment,0.07122324228692496,0.017489864269630673
+ExperienceYearsInCurrentRole,0.0520838246837811,0.019307402624763326
+EmpWorkLifeBalance,0.011257822013823764,0.008643086966756485
+EmpHourlyRate,0.0029594267666084822,0.004617517759999988
+EmpJobRole,0.002528168110663683,0.002364884721567772
+EducationBackground,0.0,0.0
+Gender,0.0,0.0
+EmpRelationshipSatisfaction,0.0,0.0
+EmpEducationLevel,0.0,0.0
+BusinessTravelFrequency,0.0,0.0
+DistanceFromHome,0.0,0.0
+MaritalStatus,0.0,0.0
+EmpJobSatisfaction,0.0,0.0
+EmpJobLevel,0.0,0.0
+EmpJobInvolvement,0.0,0.0
+Attrition,0.0,0.0
+OverTime,0.0,0.0
+NumCompaniesWorked,0.0,0.0
+TotalWorkExperienceInYears,0.0,0.0
+TrainingTimesLastYear,0.0,0.0
+Age,-0.0005913643912687746,0.002212682942865886
+ExperienceYearsAtThisCompany,-0.0017740931738063237,0.003548186347612648
+YearsWithCurrManager,-0.00343299301840944,0.004224219500136494
